@@ -1,0 +1,9 @@
+check_name,n,meaning
+rows,83614,all rows downloaded
+duplicate,0,same stock and day twice
+no_price,0,price is empty or zero
+outside_range,1,close is not between low and high
+no_trade,10,nobody traded that day (row is kept)
+missing_day,1,the market was open but the stock has no row
+too_big_move,0,more than 7.5% in a day; the HOSE limit is 7%
+days_behind,0,days between the newest data and the stock updated last

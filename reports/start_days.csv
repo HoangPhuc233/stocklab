@@ -1,0 +1,4 @@
+start_day,logistic,boosting,momentum,all_stocks
+min,-0.0123,0.0367,0.0878,0.1338
+median,0.1018,0.1212,0.1235,0.1403
+max,0.1457,0.191,0.1794,0.148
